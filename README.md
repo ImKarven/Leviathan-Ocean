@@ -4,11 +4,9 @@ This is a minecraft datapack that makes the oceans generate much deeper than usu
 See full description on [Modrinth](https://modrinth.com/datapack/levio).
 
 ## Version
-The `main` branch is the datapack for version 1.21.11 - 26.2.
-<br>
-If you need another version, change to the branch corresponding to that version (e.g. `ver/26.3`).
-<br>
-If the version you want doesn't have a branch for, it is not supported.
+
+This branch supports 26.3 - 26.4-rc1.
+
 ## Download
 You can download this datapack on Modrinth, or from this github repository.
 <br>
